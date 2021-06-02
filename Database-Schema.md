@@ -1,0 +1,1 @@
+![database schema](https://i.ibb.co/1RKfDx9/Screen-Shot-2021-06-02-at-11-49-24-AM.png)
