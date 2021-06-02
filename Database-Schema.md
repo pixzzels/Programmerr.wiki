@@ -1,6 +1,6 @@
 # Database Schema
 
-![database schema](https://i.ibb.co/YWrTCTm/Screen-Shot-2021-06-02-at-4-46-18-PM.png)
+![database schema](https://i.ibb.co/MNf4jXv/Screen-Shot-2021-06-02-at-5-31-17-PM.png)
 
 ## `User`
 | column name     | data type | details                 |
