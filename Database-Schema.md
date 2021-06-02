@@ -10,8 +10,8 @@
 | email           | string    | not null                |
 | username        | string    | not null                |
 | hashed_password | string    | not null                |
-| profile_img     | string    | not null                |
-| description     | string    | not null                |
+| profile_img     | string    |                         |
+| description     | string    |                         |
 | created_at      | datetime  | not null                |
 | updated_at      | datetime  | not null                |
 
@@ -84,38 +84,11 @@
 | name                    | string    | not null              |
 | programming_language_id | integer   | not null              |
 
-## `WebBasic`
+## `Web`
 | column name    | data type | details                 |
 |----------------|-----------|-------------------------|
 | id             | integer   | not null, primary key   |
-| title          | string    | not null                |
-| description    | string    | not null                |
-| delivery_time  | integer   | not null                |
-| pages          | integer   | not null                |
-| design         | boolean   | not null, default=false |
-| content_upload | boolean   | not null, default=false |
-| source_code    | boolean   | not null, default=false |
-| revisions      | integer   | not null                |
-| price          | float     | not null                |
-
-## `WebStandard`
-| column name    | data type | details                 |
-|----------------|-----------|-------------------------|
-| id             | integer   | not null, primary key   |
-| title          | string    | not null                |
-| description    | string    | not null                |
-| delivery_time  | integer   | not null                |
-| pages          | integer   | not null                |
-| design         | boolean   | not null, default=false |
-| content_upload | boolean   | not null, default=false |
-| source_code    | boolean   | not null, default=false |
-| revisions      | integer   | not null                |
-| price          | float     | not null                |
-
-## `WebPremium`
-| column name    | data type | details                 |
-|----------------|-----------|-------------------------|
-| id             | integer   | not null, primary key   |
+| type           | string    | not null                |
 | title          | string    | not null                |
 | description    | string    | not null                |
 | delivery_time  | integer   | not null                |
