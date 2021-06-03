@@ -134,7 +134,7 @@
 |----------------|-----------|-----------------------|
 | id             | integer   | not null, primary key |
 | requirement_id | integer   | not null              |
-| question_id    | integer   | not null              |
+| service_id    | integer   | not null              |
 
 ## `ReqAnswer`
 | column name | data type | details               |
