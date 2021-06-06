@@ -1,6 +1,6 @@
 # Database Schema
 
-![database schema](https://i.ibb.co/MNf4jXv/Screen-Shot-2021-06-02-at-5-31-17-PM.png)
+![database schema](https://i.ibb.co/n1HK5hs/Screen-Shot-2021-06-06-at-3-05-00-PM.png)
 
 ## `User`
 | column name     | data type | details                 |
@@ -10,6 +10,7 @@
 | email           | string    | not null                |
 | username        | string    | not null                |
 | hashed_password | string    | not null                |
+| tag_line        | string    |                         |
 | profile_img     | string    |                         |
 | description     | string    |                         |
 | created_at      | datetime  | not null                |
@@ -64,13 +65,6 @@
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
 
-## `ServiceType`
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| name        | string    | not null              |
-| category_id | integer   | not null              |
-
 ## `ProgrammingLanguage`
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -117,7 +111,6 @@
 | price           | float     | not null              |
 | user_id         | integer   | not null              |
 | category_id     | integer   | not null              |
-| service_type_id | integer   | not null              |
 | web_metadata_id | integer   | not null              |
 | web_package_id  | integer   | not null              |
 | created_at      | datetime  | not null              |
@@ -166,7 +159,6 @@
 | column name | data type | details                 |
 |-------------|-----------|-------------------------|
 | id          | integer   | not null, primary key   |
-| title       | string    | not null                |
 | description | string    | not null                |
 | score       | integer   | not null                |
 | user_id     | integer   | not null                |
